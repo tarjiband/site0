@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Pastel theme tokens */
+@theme {
+  --color-pastel-pink: #fce7f3;
+  --color-pastel-lilac: #ede9fe;
+  --color-pastel-blue: #e0f2fe;
+  --color-pastel-mint: #dcfce7;
+  --color-ink: #0f172a;
+  --shadow-soft: 0 10px 30px -10px rgba(31,41,55,.15);
+}
+
+/* Components */
+.panel { @apply rounded-3xl border border-white/60 shadow-[var(--shadow-soft)] bg-white/70 backdrop-blur; }
+.card { @apply rounded-2xl border border-white/70 bg-white/80 backdrop-blur shadow; }
+.pill { @apply rounded-full px-3 py-1 bg-white/70 border border-white/60; }
+.input { @apply w-full rounded-2xl px-4 py-3 bg-white/80 border border-white/70 outline-none focus:ring-2 focus:ring-purple-300; }
+.btn { @apply inline-flex items-center justify-center rounded-2xl px-5 py-2.5 font-semibold text-slate-800 bg-gradient-to-r from-pink-200 via-purple-200 to-blue-200 hover:shadow-md transition; }
+.badge { @apply text-xs px-2 py-1 rounded-full bg-purple-100 text-purple-700; }
+.pastel-bg { @apply bg-gradient-to-br from-pink-50 via-purple-50 to-blue-50; }
